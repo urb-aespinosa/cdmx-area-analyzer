@@ -2,7 +2,7 @@
 Last updated: 2026-12-14
 
 ## Instructions for Claude
-Read this before answering. Do not ask for the project to be explained again. Resume from "Status and next step". Work in English and correct the author's sentences, suggesting better phrasing.
+Read this before answering. Do not ask for the project to be explained again. Resume from "Status and next step".
 
 ## Project
 Open-source web app (name pending). The user picks a point in Mexico City, a radius and filters, and gets a map, charts and a short AI report about the area. For moving or curiosity, with no fixed user profile. Test case: someone who is going to rent and wants to know what is within 800 m.
@@ -26,7 +26,6 @@ Open-source web app (name pending). The user picks a point in Mexico City, a rad
 - Checkboxes before free text.
 - The report states which criteria are met, without giving a verdict.
 - Official sources first; free options preferred.
-- Independent from the travel map app.
 
 Details: DECISIONS.md and DATA_SOURCES.md.
 

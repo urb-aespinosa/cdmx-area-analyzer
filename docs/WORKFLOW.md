@@ -11,8 +11,5 @@
 4. Review and adjustments.
 5. Update decisions and development log.
 
-## Language
-We work in English. Claude corrects the author's sentences and suggests more natural phrasing.
-
 ## Criteria
-Prefer free options, record alternatives and be able to defend every decision. Planned time: 4 hours a day.
+Prefer free options, record alternatives and be able to defend every decision.
