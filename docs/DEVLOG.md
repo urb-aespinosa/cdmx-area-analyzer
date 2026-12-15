@@ -8,3 +8,8 @@
 - Switched the project to English.
 - Decided: user interface in Spanish, code in English.
 - **Next:** explore the DENUE data for Mexico City.
+
+## 2026-12-15 | Stage 0
+- Created the Git repository and published it on GitHub: https://github.com/urb-aespinosa/cdmx-area-analyzer
+- Removed personal details from the context and workflow documents.
+- **Next:** add a LICENSE, then explore the DENUE data for Mexico City.
