@@ -15,6 +15,7 @@ Dated 2026-12-14. Proposed by Claude or the author in conversation and approved 
 | 9 | Publishable stages | Show progress early | Publishing only at the end |
 | 10 | Develop the project in English | Interview practice | Spanish |
 | 11 | User interface in Spanish; front-end and back-end code in English | Users are exploring Mexico City; English code is standard for a portfolio | Everything in one language |
+| 12 | MIT license | Short, permissive and widely understood; encourages reuse | GPL (requires derivative works to stay open) |
 
 ## Open
-Framework, database, map library, AI provider, hosting, license.
+Framework, database, map library, AI provider, hosting.
